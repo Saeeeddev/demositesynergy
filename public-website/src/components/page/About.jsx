@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { FaLinkedinIn } from 'react-icons/fa';
 import Header from '../website/Header';
 import Footer from '../website/Footer';
 import saeedImg from '../../assets/Profile/saeedprofil.png';
@@ -17,6 +18,12 @@ const About = () => {
   const teamMembers = t('team.members', { returnObjects: true });
   // Define the order to maintain the layout from the original design
   const memberOrder = ['younes', 'amir', 'saeed', 'reza'];
+  // LinkedIn profiles (members without a link are intentionally omitted)
+  const linkedinLinks = {
+    younes: 'https://www.linkedin.com/in/younes-noorollahi-67a77947/',
+    amir: 'https://www.linkedin.com/in/amir-naseri-174a4416a/',
+    reza: 'https://www.linkedin.com/in/reza-dolati-b0ab48163/',
+  };
 
 
   
@@ -168,7 +175,21 @@ const About = () => {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <h3 className="font-semibold text-gray-900 text-lg">{member.name}</h3>
+                    <div className="flex items-center justify-center gap-2">
+                      <h3 className="font-semibold text-gray-900 text-lg">{member.name}</h3>
+                      {linkedinLinks[memberKey] && (
+                        <a
+                          href={linkedinLinks[memberKey]}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${member.name} on LinkedIn`}
+                          title="LinkedIn"
+                          className="inline-flex items-center justify-center w-7 h-7 shrink-0 rounded-full bg-[#0A66C2]/10 text-[#0A66C2] hover:bg-[#0A66C2] hover:text-white transition-colors duration-200"
+                        >
+                          <FaLinkedinIn className="w-3.5 h-3.5" aria-hidden="true" />
+                        </a>
+                      )}
+                    </div>
                     <p className="text-gray-600 text-sm">{member.role}</p>
                   </div>
                 );
