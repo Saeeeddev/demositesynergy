@@ -37,6 +37,28 @@
       }
     }
   },
+  "team": {
+    "badge": "THE TEAM BEHIND IT",
+    "title": "A dedicated team crafting the ultimate site selection platform for developers & investors",
+    "members": {
+      "younes": {
+        "name": "Dr. Younes Noorollahi",
+        "role": "Board Member & Co-Founder (Renewable Energy)"
+      },
+      "amir": {
+        "name": "Amir Naseri",
+        "role": "Chairman of the Board & Co-Founder (Geography & Spatial Analysis)"
+      },
+      "saeed": {
+        "name": "Saeed Dolati",
+        "role": "Co-Founder (Computer Engineering & Intelligent Systems)"
+      },
+      "reza": {
+        "name": "Reza Dolati",
+        "role": "CEO & Co-Founder (Electrical Engineering & Renewable Energy)"
+      }
+    }
+  },
   "download": {
     "badge": "NEXT STEP",
     "title": "Contact us about your project location",
